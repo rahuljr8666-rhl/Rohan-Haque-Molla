@@ -1,0 +1,7 @@
+{
+  "name": "Voice Accountant",
+  "description": "An intelligent accounting application that allows you to record income and expenses using your voice. It transcribes your speech, parses the transaction details, and provides a clear summary of your financial activity.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

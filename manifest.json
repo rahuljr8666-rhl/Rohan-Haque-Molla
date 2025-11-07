@@ -1,0 +1,21 @@
+{
+  "name": "Voice Accountant",
+  "short_name": "VoiceAcct",
+  "description": "An intelligent accounting application that allows you to record income and expenses using your voice.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
